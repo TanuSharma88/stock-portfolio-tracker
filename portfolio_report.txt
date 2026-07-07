@@ -1,0 +1,5 @@
+STOCK PORTFOLIO REPORT
+==============================
+AAPL : 70 shares = $12600
+------------------------------
+Total Investment Value = $12600
